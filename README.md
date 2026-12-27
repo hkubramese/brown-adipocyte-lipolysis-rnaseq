@@ -6,7 +6,7 @@ This repository contains the first step towards that question: quality control a
 
 ## Data
 
-- **Paper:** Markussen et al. (2022), [Nature Communications 13, 3956]([https://doi.org/10.1038/s41467-022-31525-8](https://pubmed.ncbi.nlm.nih.gov/35803907/))
+- **Paper:** Markussen et al. (2022), [Nature Communications 13, 3956] [https://doi.org/10.1038/s41467-022-31525-8](https://pubmed.ncbi.nlm.nih.gov/35803907/)
 - **GEO:** [GSE203247](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203247)
 - **Sequencing:** Illumina NovaSeq 6000, paired-end, 2 × 50 bases
 - **Design:** 3 Vehicle (control) and 3 SR-3420 samples. Each sample was sequenced on two lanes, so there are 12 runs. See `samples.csv`.
